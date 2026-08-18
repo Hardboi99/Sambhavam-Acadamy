@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scholarship Programme | SAMBHAVAM Foundation</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div style="height:4px;background:linear-gradient(90deg, #003882, #07A698, #169136, #F18805, #E53914);"></div>
+    <header class="header sticky-active border-bottom py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="index.html" class="text-decoration-none"><div class="fw-bold fs-4 text-dark">SAMBHAVAM<span class="text-success">.</span></div></a>
+            <a href="#apply" class="btn btn-success">Apply for Scholarship</a>
+        </div>
+    </header>
+
+    <section class="py-5 text-white text-center" style="background:#0E121D;">
+        <div class="container py-4">
+            <span class="badge bg-success mb-3 px-3 py-2">EQUAL OPPORTUNITY</span>
+            <h1 class="fw-bold display-5">SAMBHAVAM Scholarship Initiative</h1>
+            <p class="mx-auto text-white-50" style="max-width:600px;">100% merit and need-based financial sponsorship for deserving candidates across India.</p>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light" id="apply">
+        <div class="container py-4" style="max-width:700px;">
+            <div class="bg-white p-5 rounded-4 shadow-sm border">
+                <h3 class="fw-bold mb-4 text-center">Scholarship Application Form</h3>
+                <form onsubmit="event.preventDefault(); alert('Application received! SAMBHAVAM team will contact you soon.');">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Email Address</label>
+                        <input type="email" class="form-control" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Programme Choice</label>
+                        <select class="form-select" required>
+                            <option value="">Select Programme</option>
+                            <option>Future Skills &amp; AI Literacy</option>
+                            <option>Civil Services Prep</option>
+                            <option>Engineering &amp; Technology</option>
+                            <option>Climate Action</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Statement of Purpose / Why do you need this scholarship?</label>
+                        <textarea class="form-control" rows="4" placeholder="Briefly describe your goals..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100 py-3 fw-bold">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-white text-center">
+        <div class="container"><p class="small text-white-50 mb-0">Copyright &copy; 2026 SAMBHAVAM Foundation. All Rights Reserved.</p></div>
+    </footer>
+</body>
+</html>

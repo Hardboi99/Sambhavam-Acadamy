@@ -1,0 +1,8 @@
+# Environment and dependency files
+server/.env
+server/node_modules/
+
+# Logs and local operating-system files
+*.log
+.DS_Store
+Thumbs.db

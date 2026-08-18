@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse SAMBHAVAM Academy Courses — Future Skills, Civil Services, Technology, AI, and Leadership.">
+
+    <title>Course Page | SAMBHAVAM Foundation</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --ed-accent: #00b9a7;
+            --ed-accent-dark: #0f9c92;
+            --ed-bg-soft: #edf2f3;
+            --ed-text: #1d2b35;
+            --ed-muted: #6a7581;
+            --ed-light: #f6f8f9;
+            --ed-gold: #f3bd58;
+            --ed-border: #e6ebee;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+            background: #f9f9f9;
+            color: var(--ed-text);
+        }
+        a { text-decoration: none; }
+        img { max-width: 100%; display: block; }
+
+        .topbar {
+            background: #0f1720;
+            color: #fff;
+            font-size: 0.8rem;
+            padding: 0.7rem 0;
+        }
+        .topbar-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .topbar-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            opacity: 0.9;
+        }
+        .topbar-item i {
+            font-size: 0.75rem;
+            color: #dae6eb;
+        }
+        .topbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .nav-wrap {
+            background: #ffffff;
+            border-bottom: 1px solid var(--ed-border);
+        }
+        .nav-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.2rem 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 2.1rem;
+            color: #0d1d22;
+        }
+        .brand-mark {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--ed-accent), #1fbce0);
+            position: relative;
+            display: inline-block;
+            box-shadow: 0 10px 22px rgba(8, 165, 153, 0.2);
+        }
+        .brand-mark::before,
+        .brand-mark::after {
+            content: "";
+            position: absolute;
+            inset: 8px;
+            border: 2px solid rgba(255,255,255,0.82);
+            border-radius: 6px 6px 12px 12px;
+            transform: skewY(22deg);
+        }
+        .brand-mark::after {
+            inset: 12px 9px 9px 9px;
+            border-width: 2px 0 0 0;
+            border-radius: 0;
+            transform: none;
+        }
+        .main-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            font-weight: 600;
+            color: #1d2b35;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            font-size: 0.8rem;
+        }
+        .main-menu a {
+            color: #1d2b35;
+            position: relative;
+            padding-bottom: 4px;
+        }
+        .main-menu a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: var(--ed-accent);
+            transition: 0.25s ease;
+        }
+        .main-menu a:hover::after { width: 100%; }
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .circle-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid var(--ed-border);
+            background: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ed-text);
+            font-size: 1rem;
+            position: relative;
+        }
+        .circle-icon .count {
+            position: absolute;
+            top: -5px;
+            right: -2px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--ed-accent);
+            color: #fff;
+            font-size: 0.62rem;
+            display: grid;
+            place-items: center;
+            font-weight: 700;
+        }
+        .trial-btn {
+            background: linear-gradient(135deg, #2fc7be, #11a4c2);
+            color: white;
+            border: none;
+            border-radius: 999px;
+            padding: 0.9rem 1.5rem;
+            font-weight: 700;
+            box-shadow: 0 14px 26px rgba(21, 145, 152, 0.22);
+        }
+
+        .course-hero {
+            position: relative;
+            background: #eaf1f2;
+            min-height: 480px;
+            overflow: hidden;
+        }
+        .course-hero-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 60px 24px 0;
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            min-height: 480px;
+            align-items: center;
+            position: relative;
+        }
+        .hero-copy {
+            position: relative;
+            z-index: 2;
+            padding-left: 20px;
+        }
+        .hero-copy h1 {
+            margin: 0;
+            font-size: clamp(2.7rem, 4vw, 5rem);
+            line-height: 1.02;
+            font-weight: 800;
+            color: #1a2d35;
+        }
+        .breadcrumb {
+            margin-top: 18px;
+            font-size: 1.05rem;
+            color: #415765;
+        }
+        .breadcrumb strong { color: #1a2d35; }
+        .hero-copy .dash {
+            position: relative;
+            display: inline-block;
+            width: 120px;
+            height: 2px;
+            background: #1f2d35;
+            margin-right: 18px;
+            vertical-align: middle;
+        }
+        .hero-copy .dash::before {
+            content: "";
+            position: absolute;
+            right: -14px;
+            top: -5px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #f4b73d;
+            transform: rotate(45deg);
+        }
+        .hero-graphic {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 360px;
+        }
+        .hero-photo {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 640px);
+            border-radius: 24px 24px 0 24px;
+            overflow: hidden;
+            box-shadow: 0 30px 50px rgba(52, 68, 74, 0.12);
+            background: #dfe7ed;
+        }
+        .hero-photo img {
+            width: 100%;
+            height: 470px;
+            object-fit: cover;
+            display: block;
+        }
+        .hero-pattern {
+            position: absolute;
+            right: 30px;
+            bottom: 34px;
+            width: 180px;
+            height: 180px;
+            background: linear-gradient(135deg, rgba(21, 183, 166, 0.18), rgba(38, 145, 208, 0.08));
+            border: 2px solid rgba(12, 153, 143, 0.45);
+            border-radius: 24px;
+            transform: rotate(18deg);
+        }
+        .hero-pattern::before {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border: 2px solid rgba(12, 153, 143, 0.38);
+            border-radius: 18px;
+            transform: rotate(6deg);
+        }
+        .hero-dots {
+            position: absolute;
+            left: 45px;
+            bottom: 30px;
+            display: flex;
+            gap: 12px;
+        }
+        .hero-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(15, 119, 164, 0.22);
+        }
+        .hero-dots span:nth-child(2) {
+            background: rgba(15, 119, 164, 0.42);
+        }
+
+        .course-feature {
+            background: #f5f6f7;
+            padding: 80px 0 100px;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 999px;
+            border: 1px solid rgba(31, 187, 170, 0.35);
+            background: rgba(40, 201, 182, 0.08);
+            color: var(--ed-accent-dark);
+            padding: 0.55rem 1rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+        .section-head h2 {
+            margin: 0;
+            font-size: clamp(2.2rem, 4vw, 4rem);
+            line-height: 1.1;
+            font-weight: 700;
+            color: #1c2a30;
+        }
+
+        .card-grid {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+        }
+        .course-card {
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 20px 35px rgba(16, 38, 54, 0.06);
+            border: 1px solid rgba(15, 27, 34, 0.04);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 28px 50px rgba(9, 23, 36, 0.12);
+        }
+        .course-thumb {
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            color: #fff;
+        }
+        .course-thumb::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255,255,255,0.06);
+        }
+        .course-thumb i {
+            position: relative;
+            z-index: 1;
+            font-size: 3.6rem;
+            opacity: 0.92;
+        }
+        .course-card-body {
+            padding: 24px 20px 18px;
+        }
+        .course-card-body h3 {
+            margin: 0 0 10px;
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: #1b2a30;
+        }
+        .course-card-body p {
+            margin: 0;
+            font-size: 0.96rem;
+            line-height: 1.7;
+            color: #5d6872;
+        }
+        .card-meta {
+            border-top: 1px solid rgba(20, 34, 41, 0.08);
+            margin-top: 18px;
+            padding-top: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .course-price {
+            font-weight: 800;
+            font-size: 1.04rem;
+            color: #0d9b94;
+        }
+        .course-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(9, 176, 170, 0.14);
+            color: var(--ed-accent-dark);
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        @media (max-width: 980px) {
+            .nav-inner { flex-wrap: wrap; }
+            .main-menu {
+                width: 100%;
+                justify-content: center;
+                order: 3;
+                flex-wrap: wrap;
+            }
+            .course-hero-inner {
+                grid-template-columns: 1fr;
+                padding-top: 50px;
+            }
+            .hero-copy { padding-left: 0; }
+            .card-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 640px) {
+            .topbar-inner, .nav-inner { padding-left: 16px; padding-right: 16px; }
+            .brand { font-size: 1.8rem; }
+            .header-actions { width: 100%; justify-content: flex-end; }
+            .card-grid { grid-template-columns: 1fr; }
+            .course-thumb { height: 220px; }
+            .hero-photo img { height: 380px; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-item"><i class="fa-solid fa-phone"></i><span>256 214 203 215</span></div>
+            <div class="topbar-item"><i class="fa-solid fa-location-dot"></i><span>Helado Street, New York</span></div>
+            <div class="topbar-item"><i class="fa-regular fa-clock"></i><span>Mon - Sat: 8:00 - 15:00</span></div>
+            <div class="topbar-actions">
+                <span class="topbar-item"><i class="fa-solid fa-right-to-bracket"></i><span>Login / Register</span></span>
+                <span class="topbar-item"><i class="fa-solid fa-user"></i><span>Follow Us</span></span>
+            </div>
+        </div>
+    </div>
+
+    <header class="nav-wrap">
+        <div class="nav-inner">
+            <div class="brand-wrap">
+                <a href="index.html" class="brand" aria-label="SAMBHAVAM logo">
+                    <span class="brand-mark"></span>
+                    <span>EdCare</span>
+                </a>
+            </div>
+
+            <nav class="main-menu" aria-label="Main navigation">
+                <a href="#">Home</a>
+                <a href="#">Courses</a>
+                <a href="#">Shop</a>
+                <a href="#">Pages</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="circle-icon" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button class="circle-icon" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i><span class="count">0</span></button>
+                <button class="trial-btn">Start Free Trial</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="course-hero">
+            <div class="course-hero-inner">
+                <div class="hero-copy">
+                    <div class="dash"></div>
+                    <h1>Course Page</h1>
+                    <div class="breadcrumb"><span>Home</span> / <strong>Course Page</strong></div>
+                    <div class="hero-dots">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="hero-graphic">
+                    <div class="hero-pattern"></div>
+                    <div class="hero-photo">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Student learning">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="course-feature">
+            <div class="section-head">
+                <div class="section-tag"><i class="fa-solid fa-bolt"></i> Top Class Courses</div>
+                <h2>Explore Featured Courses</h2>
+            </div>
+
+            <div class="card-grid">
+                <article class="course-card">
+                    <div class="course-thumb" style="background: linear-gradient(135deg, #2a3d64, #1f78a2);">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="course-card-body">
+                        <h3>HTML / Web Design</h3>
+                        <p>Build clean, responsive interfaces from scratch with real-world web design principles and UI patterns.</p>
+                        <div class="card-meta">
+                            <span class="course-price">HTML</span>
+                            <a href="course-details.html" class="course-link" aria-label="View HTML course">→</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-thumb" style="background: linear-gradient(135deg, #4b2662, #6e39b0);">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <div class="course-card-body">
+                        <h3>UI / UX Essentials</h3>
+                        <p>Learn design systems, mobile-first thinking, and user-centered workflows used by modern product teams.</p>
+                        <div class="card-meta">
+                            <span class="course-price">Design</span>
+                            <a href="course-details.html" class="course-link" aria-label="View design course">→</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <div class="course-thumb" style="background: linear-gradient(135deg, #243b64, #4f92d2);">
+                        <i class="fa-solid fa-computer"></i>
+                    </div>
+                    <div class="course-card-body">
+                        <h3>Digital Skills</h3>
+                        <p>Advance your technical confidence with coding, CMS workflows, and modern productivity tools for career growth.</p>
+                        <div class="card-meta">
+                            <span class="course-price">Online</span>
+                            <a href="course-details.html" class="course-link" aria-label="View digital skills course">→</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <script src="assets/js/vendor/jquery.isotope.js"></script>
+    <script src="assets/js/vendor/waypoints.min.js"></script>
+    <script src="assets/js/vendor/moment.min.js"></script>
+    <script src="assets/js/vendor/daterangepicker.min.js"></script>
+    <script src="assets/js/vendor/venobox.min.js"></script>
+    <script src="assets/js/vendor/odometer.min.js"></script>
+    <script src="assets/js/vendor/countdown.js"></script>
+    <script src="assets/js/vendor/meanmenu.js"></script>
+    <script src="assets/js/vendor/smooth-scroll.js"></script>
+    <script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+    <script src="assets/js/vendor/wow.min.js"></script>
+    <script src="assets/js/vendor/jquery.carouselTicker.js"></script>
+    <script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/vendor/nice-select.js"></script>
+    <script src="assets/js/vendor/swiper.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

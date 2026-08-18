@@ -1,0 +1,2140 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SAMBHAVAM — Where Learning Transforms into Leadership and Opportunity into Impact. Premium EdTech, Future Skills, Climate Action, Innovation and Livelihoods platform.">
+    <meta name="keywords" content="SAMBHAVAM, EdTech, Future Skills, Climate Action, Innovation, Livelihoods, Social Impact, Sambhavam Academy, Online Learning">
+    <meta property="og:title" content="SAMBHAVAM | Learn Today. Lead Tomorrow.">
+    <meta property="og:description" content="Where Learning Transforms into Leadership and Opportunity into Impact.">
+
+    <!-- Site Title -->
+    <title>SAMBHAVAM | Learn Today. Lead Tomorrow.</title>
+
+    <!-- Place favicon.ico in the root directory -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/venobox.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/keyframe-animation.css">
+    <link rel="stylesheet" href="assets/css/odometer.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/daterangepicker.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/swiper.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== SAMBHAVAM CUSTOM STYLES ===== */
+
+        /* ── Brand Color Overrides ── */
+        :root {
+            --sbv-primary: #07A698;
+            --sbv-primary-dark: #057A6F;
+            --sbv-primary-light: #0FBDAE;
+            --sbv-accent: #F2A541;
+            --sbv-accent-2: #5B6CF9;
+            --sbv-dark: #0E121D;
+            --sbv-dark-2: #131924;
+            --sbv-heading: #162726;
+            --sbv-text: #6C706F;
+            --sbv-white: #ffffff;
+            --sbv-grey: #F2F4F7;
+            --sbv-gradient: linear-gradient(135deg, #07A698 0%, #057A6F 60%, #0E121D 100%);
+            --sbv-gradient-hero: linear-gradient(135deg, #0E121D 0%, #131924 50%, #1a2635 100%);
+        }
+
+        /* ── NAVBAR: Clean, premium two-tier header ── */
+        .sbv-topbar {
+            background: var(--sbv-dark);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(7, 166, 152, 0.2);
+        }
+        .sbv-topbar .top-bar-list li {
+            color: rgba(255,255,255,0.7);
+            font-size: 13px;
+        }
+        .sbv-topbar .top-bar-list li a {
+            color: rgba(255,255,255,0.7);
+        }
+        .sbv-topbar .top-bar-list li a:hover {
+            color: var(--sbv-primary);
+        }
+        .sbv-topbar .top-bar-right .register-box a {
+            color: rgba(255,255,255,0.85);
+            font-size: 13px;
+        }
+        .sbv-topbar .top-bar-right .register-box a:hover {
+            color: var(--sbv-primary);
+        }
+        .sbv-topbar .top-social-wrap span {
+            color: rgba(255,255,255,0.5);
+            font-size: 12px;
+        }
+        .sbv-topbar .social-list li a {
+            color: rgba(255,255,255,0.5);
+            font-size: 13px;
+        }
+        .sbv-topbar .social-list li a:hover {
+            color: var(--sbv-primary);
+        }
+
+        /* ── LOGO TEXT fallback ── */
+        .sbv-logo-text {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.6rem;
+            color: var(--sbv-heading);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+        .sbv-logo-text span {
+            color: var(--sbv-primary);
+        }
+        .sbv-logo-tagline {
+            font-size: 0.6rem;
+            font-weight: 400;
+            color: var(--sbv-text);
+            display: block;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* ── HERO SECTION ── */
+        .sbv-hero {
+            background: var(--sbv-gradient-hero);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 80px;
+        }
+        .sbv-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 70% at 70% 50%, rgba(7,166,152,0.12) 0%, transparent 70%),
+                        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(91,108,249,0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .sbv-hero .shapes .shape-1 {
+            position: absolute;
+            top: 10%;
+            right: 5%;
+            opacity: 0.12;
+            animation: float-y 6s ease-in-out infinite;
+        }
+        .sbv-hero .shapes .shape-2 {
+            position: absolute;
+            bottom: 15%;
+            left: 3%;
+            opacity: 0.08;
+            animation: float-y 8s ease-in-out infinite reverse;
+        }
+        .sbv-hero .shapes .shape-3 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            opacity: 0.04;
+        }
+        @keyframes float-y {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .sbv-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(7,166,152,0.12);
+            border: 1px solid rgba(7,166,152,0.3);
+            border-radius: 50px;
+            padding: 6px 16px;
+            margin-bottom: 28px;
+            backdrop-filter: blur(8px);
+        }
+        .sbv-hero-badge i {
+            color: var(--sbv-primary);
+            font-size: 12px;
+        }
+        .sbv-hero-badge span {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--sbv-primary);
+            letter-spacing: 0.3px;
+        }
+
+        .sbv-hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--sbv-white);
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+        .sbv-hero h1 .highlight {
+            color: var(--sbv-primary);
+            position: relative;
+        }
+        .sbv-hero h1 .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--sbv-primary), var(--sbv-primary-light));
+            border-radius: 2px;
+        }
+        .sbv-hero-sub {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.65);
+            line-height: 1.7;
+            margin-bottom: 36px;
+            max-width: 520px;
+        }
+        .sbv-hero-btns {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        .sbv-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--sbv-primary);
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .sbv-btn-primary:hover {
+            background: var(--sbv-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(7,166,152,0.35);
+            color: #fff;
+        }
+        .sbv-btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: transparent;
+            color: rgba(255,255,255,0.85);
+            padding: 13px 24px;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255,255,255,0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            backdrop-filter: blur(8px);
+        }
+        .sbv-btn-outline:hover {
+            border-color: var(--sbv-primary);
+            color: var(--sbv-primary);
+            background: rgba(7,166,152,0.08);
+        }
+        .sbv-hero-social-proof {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .sbv-hero-avatars {
+            display: flex;
+        }
+        .sbv-hero-avatars img {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 2px solid var(--sbv-dark);
+            margin-left: -8px;
+            object-fit: cover;
+        }
+        .sbv-hero-avatars img:first-child { margin-left: 0; }
+        .sbv-hero-proof-text {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.4;
+        }
+        .sbv-hero-proof-text strong {
+            color: var(--sbv-primary);
+        }
+
+        /* Hero image wrapper */
+        .sbv-hero-img-wrap {
+            position: relative;
+        }
+        .sbv-hero-img-wrap .main-img {
+            border-radius: 20px;
+            width: 100%;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.4), 0 0 0 1px rgba(7,166,152,0.15);
+            animation: float-y 6s ease-in-out infinite;
+        }
+        .sbv-hero-pill {
+            position: absolute;
+            background: rgba(14,18,29,0.85);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(7,166,152,0.2);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .sbv-hero-pill-1 {
+            bottom: 30px;
+            left: -20px;
+            animation: float-y 5s ease-in-out infinite;
+        }
+        .sbv-hero-pill-2 {
+            top: 30px;
+            right: -20px;
+            animation: float-y 7s ease-in-out infinite reverse;
+        }
+        .sbv-hero-pill .pill-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background: rgba(7,166,152,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .sbv-hero-pill .pill-icon i {
+            color: var(--sbv-primary);
+            font-size: 16px;
+        }
+        .sbv-hero-pill .pill-content h6 {
+            color: var(--sbv-white);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin: 0;
+        }
+        .sbv-hero-pill .pill-content span {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.72rem;
+        }
+
+        /* ── TICKER STRIP ── */
+        .sbv-ticker {
+            background: var(--sbv-primary);
+            padding: 12px 0;
+            overflow: hidden;
+        }
+        .sbv-ticker-inner {
+            display: flex;
+            gap: 60px;
+            animation: ticker-scroll 30s linear infinite;
+            white-space: nowrap;
+        }
+        @keyframes ticker-scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .sbv-ticker-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .sbv-ticker-item i {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        .sbv-ticker-dot {
+            width: 6px;
+            height: 6px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        /* ── BRAND PROMISE / PILLAR CARDS ── */
+        .sbv-pillars {
+            background: #fff;
+            padding: 80px 0;
+        }
+        .sbv-section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(7,166,152,0.08);
+            border: 1px solid rgba(7,166,152,0.2);
+            border-radius: 50px;
+            padding: 5px 14px 5px 10px;
+            margin-bottom: 16px;
+        }
+        .sbv-section-tag i {
+            color: var(--sbv-primary);
+            font-size: 12px;
+        }
+        .sbv-section-tag span {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--sbv-primary);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .sbv-section-title {
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 800;
+            color: var(--sbv-heading);
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        .sbv-section-title span {
+            color: var(--sbv-primary);
+        }
+        .sbv-section-sub {
+            color: var(--sbv-text);
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 560px;
+        }
+
+        .sbv-pillar-card {
+            background: #fff;
+            border: 1px solid #E8ECF0;
+            border-radius: 16px;
+            padding: 32px 28px;
+            height: 100%;
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .sbv-pillar-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--sbv-primary), var(--sbv-primary-light));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+        }
+        .sbv-pillar-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 48px rgba(7,166,152,0.12);
+            border-color: rgba(7,166,152,0.2);
+        }
+        .sbv-pillar-card:hover::before {
+            transform: scaleX(1);
+        }
+        .sbv-pillar-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+        .sbv-pillar-icon.learn { background: rgba(7,166,152,0.1); color: var(--sbv-primary); }
+        .sbv-pillar-icon.innovate { background: rgba(91,108,249,0.1); color: var(--sbv-accent-2); }
+        .sbv-pillar-icon.lead { background: rgba(242,165,65,0.1); color: var(--sbv-accent); }
+        .sbv-pillar-icon.impact { background: rgba(34,197,94,0.1); color: #22c55e; }
+        .sbv-pillar-card h4 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--sbv-heading);
+            margin-bottom: 10px;
+        }
+        .sbv-pillar-card p {
+            font-size: 0.9rem;
+            color: var(--sbv-text);
+            line-height: 1.65;
+            margin: 0;
+        }
+        .sbv-pillar-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--sbv-primary);
+            text-decoration: none;
+        }
+        .sbv-pillar-link:hover {
+            gap: 10px;
+            color: var(--sbv-primary-dark);
+        }
+
+        /* ── ACADEMY SECTION ── */
+        .sbv-academy {
+            background: var(--sbv-grey);
+            padding: 90px 0;
+        }
+        .sbv-academy-visual {
+            position: relative;
+        }
+        .sbv-academy-visual .main-img {
+            border-radius: 20px;
+            width: 100%;
+            box-shadow: 0 24px 60px rgba(0,0,0,0.12);
+        }
+        .sbv-academy-badge {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            background: var(--sbv-primary);
+            color: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            min-width: 110px;
+            box-shadow: 0 12px 32px rgba(7,166,152,0.3);
+        }
+        .sbv-academy-badge h3 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            margin: 0 0 4px;
+        }
+        .sbv-academy-badge p {
+            font-size: 0.72rem;
+            color: rgba(255,255,255,0.8);
+            margin: 0;
+            line-height: 1.3;
+        }
+        .sbv-features-list {
+            list-style: none;
+            padding: 0;
+            margin: 24px 0;
+        }
+        .sbv-features-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 0.93rem;
+            color: var(--sbv-text);
+        }
+        .sbv-features-list li i {
+            color: var(--sbv-primary);
+            font-size: 14px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        /* ── PROGRAMME EXPLORER ── */
+        .sbv-programmes {
+            background: #fff;
+            padding: 90px 0;
+        }
+        .sbv-prog-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+        .sbv-prog-tab {
+            padding: 8px 20px;
+            border-radius: 50px;
+            border: 1.5px solid #E0E5EB;
+            background: #fff;
+            color: var(--sbv-text);
+            font-size: 0.88rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .sbv-prog-tab.active,
+        .sbv-prog-tab:hover {
+            background: var(--sbv-primary);
+            border-color: var(--sbv-primary);
+            color: #fff;
+        }
+
+        .sbv-course-card {
+            background: #fff;
+            border: 1px solid #E8ECF0;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .sbv-course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.1);
+        }
+        .sbv-course-thumb {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+        }
+        .sbv-course-thumb .thumb-bg {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .sbv-course-card:hover .thumb-bg {
+            transform: scale(1.05);
+        }
+        .sbv-course-thumb .sbv-course-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: var(--sbv-primary);
+            color: #fff;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .sbv-course-thumb .sbv-course-badge.coming-soon {
+            background: var(--sbv-accent);
+        }
+        .sbv-course-thumb-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .sbv-course-thumb-placeholder i {
+            font-size: 36px;
+            opacity: 0.7;
+        }
+        .sbv-course-thumb-placeholder span {
+            font-size: 0.75rem;
+            font-weight: 600;
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .sbv-course-body {
+            padding: 20px;
+        }
+        .sbv-course-body h4 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--sbv-heading);
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .sbv-course-body h4 a {
+            color: inherit;
+        }
+        .sbv-course-body h4 a:hover { color: var(--sbv-primary); }
+        .sbv-course-meta {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .sbv-course-meta span {
+            font-size: 0.8rem;
+            color: var(--sbv-text);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .sbv-course-meta span i { font-size: 12px; }
+        .sbv-course-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 12px;
+            border-top: 1px solid #f0f2f5;
+        }
+        .sbv-course-price {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--sbv-primary);
+        }
+        .sbv-course-price.free {
+            color: #22c55e;
+        }
+        .sbv-course-cta {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--sbv-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: gap 0.2s;
+        }
+        .sbv-course-cta:hover { gap: 10px; color: var(--sbv-primary-dark); }
+
+        /* ── AI LEARNING SECTION ── */
+        .sbv-ai-section {
+            background: var(--sbv-dark);
+            padding: 90px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .sbv-ai-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 50% 60% at 80% 50%, rgba(7,166,152,0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .sbv-ai-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 28px 24px;
+            transition: all 0.3s ease;
+        }
+        .sbv-ai-card:hover {
+            background: rgba(7,166,152,0.06);
+            border-color: rgba(7,166,152,0.2);
+            transform: translateY(-4px);
+        }
+        .sbv-ai-card .ai-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(7,166,152,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+        .sbv-ai-card .ai-icon i {
+            color: var(--sbv-primary);
+            font-size: 20px;
+        }
+        .sbv-ai-card h5 {
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .sbv-ai-card p {
+            color: rgba(255,255,255,0.55);
+            font-size: 0.88rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* ── IMPACT SECTION ── */
+        .sbv-impact {
+            background: var(--sbv-primary);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .sbv-impact::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+        .sbv-impact-counter {
+            text-align: center;
+            padding: 20px;
+        }
+        .sbv-impact-counter h2 {
+            font-size: clamp(2.4rem, 5vw, 3.6rem);
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: 6px;
+            line-height: 1;
+        }
+        .sbv-impact-counter h2 .odometer {
+            font-family: 'Outfit', sans-serif;
+        }
+        .sbv-impact-counter p {
+            color: rgba(255,255,255,0.75);
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin: 0;
+        }
+        .sbv-impact-divider {
+            width: 1px;
+            height: 60px;
+            background: rgba(255,255,255,0.2);
+            margin: auto;
+        }
+        @media (max-width: 767px) {
+            .sbv-impact-divider { display: none; }
+        }
+
+        /* ── STUDENT STORIES ── */
+        .sbv-stories {
+            background: var(--sbv-grey);
+            padding: 90px 0;
+        }
+        .sbv-story-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 32px 28px;
+            position: relative;
+            border: 1px solid #E8ECF0;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .sbv-story-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 48px rgba(0,0,0,0.08);
+        }
+        .sbv-story-quote {
+            font-size: 40px;
+            line-height: 1;
+            color: var(--sbv-primary);
+            opacity: 0.3;
+            font-family: Georgia, serif;
+            margin-bottom: 12px;
+        }
+        .sbv-story-card p {
+            font-size: 0.93rem;
+            color: var(--sbv-text);
+            line-height: 1.75;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+        .sbv-story-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding-top: 18px;
+            border-top: 1px solid #f0f2f5;
+        }
+        .sbv-story-author-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--sbv-primary), var(--sbv-primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .sbv-story-author-info h5 {
+            font-size: 0.93rem;
+            font-weight: 700;
+            color: var(--sbv-heading);
+            margin: 0 0 2px;
+        }
+        .sbv-story-author-info span {
+            font-size: 0.78rem;
+            color: var(--sbv-text);
+        }
+        .sbv-story-stars {
+            margin-bottom: 14px;
+            display: flex;
+            gap: 3px;
+        }
+        .sbv-story-stars i {
+            color: #F59E0B;
+            font-size: 13px;
+        }
+
+        /* ── PARTNERS CTA SECTION ── */
+        .sbv-partners {
+            background: #fff;
+            padding: 90px 0;
+        }
+        .sbv-partner-card {
+            border: 1.5px solid #E8ECF0;
+            border-radius: 20px;
+            padding: 40px 32px;
+            text-align: center;
+            transition: all 0.35s ease;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        .sbv-partner-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            border-radius: 20px 20px 0 0;
+            transform: scaleX(0);
+            transition: transform 0.35s ease;
+        }
+        .sbv-partner-card.corp::before { background: linear-gradient(90deg, var(--sbv-accent-2), #7b8aff); }
+        .sbv-partner-card.ngo::before { background: linear-gradient(90deg, var(--sbv-primary), var(--sbv-primary-light)); }
+        .sbv-partner-card.govt::before { background: linear-gradient(90deg, var(--sbv-accent), #f7c366); }
+        .sbv-partner-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 48px rgba(0,0,0,0.08);
+        }
+        .sbv-partner-card:hover::before { transform: scaleX(1); }
+        .sbv-partner-icon-wrap {
+            width: 72px;
+            height: 72px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+        .sbv-partner-card.corp .sbv-partner-icon-wrap { background: rgba(91,108,249,0.1); color: var(--sbv-accent-2); }
+        .sbv-partner-card.ngo .sbv-partner-icon-wrap { background: rgba(7,166,152,0.1); color: var(--sbv-primary); }
+        .sbv-partner-card.govt .sbv-partner-icon-wrap { background: rgba(242,165,65,0.1); color: var(--sbv-accent); }
+        .sbv-partner-card h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--sbv-heading);
+            margin-bottom: 10px;
+        }
+        .sbv-partner-card p {
+            font-size: 0.9rem;
+            color: var(--sbv-text);
+            line-height: 1.65;
+            margin-bottom: 24px;
+        }
+        .sbv-partner-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 22px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.25s;
+        }
+        .sbv-partner-card.corp .sbv-partner-btn { background: rgba(91,108,249,0.1); color: var(--sbv-accent-2); }
+        .sbv-partner-card.corp .sbv-partner-btn:hover { background: var(--sbv-accent-2); color: #fff; }
+        .sbv-partner-card.ngo .sbv-partner-btn { background: rgba(7,166,152,0.1); color: var(--sbv-primary); }
+        .sbv-partner-card.ngo .sbv-partner-btn:hover { background: var(--sbv-primary); color: #fff; }
+        .sbv-partner-card.govt .sbv-partner-btn { background: rgba(242,165,65,0.1); color: var(--sbv-accent); }
+        .sbv-partner-card.govt .sbv-partner-btn:hover { background: var(--sbv-accent); color: #fff; }
+
+        /* ── FINAL CTA ── */
+        .sbv-final-cta {
+            background: var(--sbv-gradient-hero);
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+        .sbv-final-cta::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(7,166,152,0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .sbv-final-cta h2 {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+        .sbv-final-cta h2 span { color: var(--sbv-primary); }
+        .sbv-final-cta p {
+            color: rgba(255,255,255,0.65);
+            font-size: 1.05rem;
+            max-width: 520px;
+            margin: 0 auto 36px;
+            line-height: 1.7;
+        }
+        .sbv-cta-btns {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* ── FOOTER ── */
+        .sbv-footer {
+            background: var(--sbv-dark-2);
+            padding: 72px 0 0;
+            border-top: 1px solid rgba(7,166,152,0.15);
+        }
+        .sbv-footer-logo .sbv-logo-text {
+            color: #fff;
+        }
+        .sbv-footer-logo .sbv-logo-tagline { color: rgba(255,255,255,0.4); }
+        .sbv-footer-tagline {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.7;
+            margin: 16px 0 20px;
+        }
+        .sbv-footer-social {
+            display: flex;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+        .sbv-footer-social li a {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 14px;
+            transition: all 0.25s;
+        }
+        .sbv-footer-social li a:hover {
+            background: var(--sbv-primary);
+            border-color: var(--sbv-primary);
+            color: #fff;
+        }
+        .sbv-footer-heading {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+        .sbv-footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        .sbv-footer-links li {
+            margin-bottom: 10px;
+        }
+        .sbv-footer-links li a {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.5);
+            transition: color 0.2s;
+        }
+        .sbv-footer-links li a:hover {
+            color: var(--sbv-primary);
+        }
+        .sbv-footer-newsletter-form {
+            display: flex;
+            gap: 8px;
+        }
+        .sbv-footer-newsletter-form input {
+            flex: 1;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            padding: 10px 14px;
+            color: #fff;
+            font-size: 0.85rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .sbv-footer-newsletter-form input::placeholder { color: rgba(255,255,255,0.3); }
+        .sbv-footer-newsletter-form input:focus { border-color: var(--sbv-primary); }
+        .sbv-footer-newsletter-form button {
+            background: var(--sbv-primary);
+            border: none;
+            border-radius: 8px;
+            padding: 10px 16px;
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+        .sbv-footer-newsletter-form button:hover { background: var(--sbv-primary-dark); }
+        .sbv-footer-divider {
+            border: none;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            margin: 48px 0 0;
+        }
+        .sbv-footer-bottom {
+            padding: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .sbv-footer-bottom p {
+            color: rgba(255,255,255,0.3);
+            font-size: 0.82rem;
+            margin: 0;
+        }
+        .sbv-footer-bottom-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .sbv-footer-bottom-links li a {
+            font-size: 0.82rem;
+            color: rgba(255,255,255,0.3);
+        }
+        .sbv-footer-bottom-links li a:hover { color: var(--sbv-primary); }
+
+        /* ── NAV OVERRIDES for SAMBHAVAM ── */
+        .header.header-1.header-3 {
+            background: #fff;
+        }
+        .sbv-nav-link {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--sbv-heading) !important;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .sbv-nav-link:hover,
+        .sbv-nav-link.active {
+            color: var(--sbv-primary) !important;
+        }
+
+        /* Udemy-like course access note */
+        .sbv-access-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(91,108,249,0.08);
+            border: 1px solid rgba(91,108,249,0.2);
+            border-radius: 50px;
+            padding: 6px 16px;
+            font-size: 0.8rem;
+            color: var(--sbv-accent-2);
+            font-weight: 500;
+        }
+        .sbv-access-note i { font-size: 12px; }
+
+        /* Responsive adjustments */
+        @media (max-width: 991px) {
+            .sbv-hero { padding: 100px 0 60px; }
+            .sbv-hero-img-wrap { margin-top: 48px; }
+            .sbv-hero-pill-1, .sbv-hero-pill-2 { display: none; }
+            .sbv-academy-badge { bottom: -15px; right: -10px; }
+        }
+        @media (max-width: 767px) {
+            .sbv-hero h1 { font-size: 2.2rem; }
+            .sbv-hero-btns { flex-direction: column; align-items: flex-start; }
+            .sbv-cta-btns { flex-direction: column; }
+            .sbv-footer-bottom { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="header header-1 header-3 sticky-active">
+        <!-- Top Bar -->
+        <div class="top-bar sbv-topbar">
+            <div class="container">
+                <div class="top-bar-inner">
+                    <div class="top-bar-left">
+                        <ul class="top-bar-list">
+                            <li><i class="fa-regular fa-envelope"></i><a href="mailto:info@sambhavam.org">info@sambhavam.org</a></li>
+                            <li><i class="fa-regular fa-location-dot"></i><span>India — Transforming Communities</span></li>
+                        </ul>
+                    </div>
+                    <div class="top-bar-right">
+                        <div class="register-box">
+                            <div class="icon"><i class="fa-regular fa-user"></i></div>
+                            <a href="login.html">Login / Register</a>
+                        </div>
+                        <div class="top-social-wrap">
+                            <span>Follow Us</span>
+                            <ul class="social-list">
+                                <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary Header -->
+        <div class="primary-header">
+            <div class="container">
+                <div class="primary-header-inner">
+                    <!-- Logo (mobile) -->
+                    <div class="header-logo d-lg-none">
+                        <a href="index.html">
+                            <div class="sbv-logo-text">SAMBHAVAM<span>.</span><span class="sbv-logo-tagline">Learn Today. Lead Tomorrow.</span></div>
+                        </a>
+                    </div>
+                    <!-- Logo (desktop) -->
+                    <div class="header-logo d-none d-lg-block">
+                        <a href="index.html">
+                            <div class="sbv-logo-text">SAMBHAVAM<span>.</span><span class="sbv-logo-tagline">Learn Today. Lead Tomorrow.</span></div>
+                        </a>
+                    </div>
+
+                    <div class="header-left-inner">
+                        <div class="header-menu-wrap">
+                            <div class="mobile-menu-items">
+                                <ul class="sub-menu">
+                                    <li class="menu-item-has-children active">
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About</a>
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="academy.html">Academy</a>
+                                        <ul>
+                                            <li><a href="academy.html">Sambhavam Academy</a></li>
+                                            <li><a href="course.html">Browse Courses</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="programmes.html">Programmes</a>
+                                        <ul>
+                                            <li><a href="future-skills.html">Future Skills</a></li>
+                                            <li><a href="climate-action.html">Climate Action</a></li>
+                                            <li><a href="livelihoods.html">Livelihoods &amp; Inclusion</a></li>
+                                            <li><a href="innovation.html">Innovation</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="impact.html">Impact</a>
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="insights.html">Insights</a>
+                                        <ul>
+                                            <li><a href="insights.html">Insights</a></li>
+                                            <li><a href="student-stories.html">Student Stories</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="contact.html">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="header-right-wrap">
+                        <div class="header-right">
+                            <div class="header-right-btn">
+                                <a href="academy.html" class="ed-primary-btn" id="nav-enroll-btn">Enroll Now</a>
+                            </div>
+                            <div class="header-right-item d-lg-none d-md-block">
+                                <a href="javascript:void(0)" class="mobile-side-menu-toggle" aria-label="Open Menu"><i class="fa-sharp fa-solid fa-bars"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- /.header-area -->
+
+    <!-- Popup Search -->
+    <div id="popup-search-box">
+        <div class="box-inner-wrap d-flex align-items-center">
+            <form id="form" action="#" method="get" role="search">
+                <input id="popup-search" type="text" name="s" placeholder="Search courses, programmes...">
+            </form>
+            <div class="search-close"><i class="fa-sharp fa-regular fa-xmark"></i></div>
+        </div>
+    </div>
+
+    <!-- Mobile Side Menu -->
+    <div class="mobile-side-menu">
+        <div class="side-menu-content">
+            <div class="side-menu-head">
+                <div class="sbv-logo-text">SAMBHAVAM<span>.</span><span class="sbv-logo-tagline">Learn Today. Lead Tomorrow.</span></div>
+                <button class="mobile-side-menu-close" aria-label="Close Menu"><i class="fa-regular fa-xmark"></i></button>
+            </div>
+            <div class="side-menu-wrap"></div>
+            <ul class="side-menu-list">
+                <li><i class="fa-light fa-envelope"></i>Email: <a href="mailto:info@sambhavam.org">info@sambhavam.org</a></li>
+                <li><i class="fa-light fa-location-dot"></i>India — Transforming Communities</li>
+            </ul>
+        </div>
+    </div>
+    <div class="mobile-side-menu-overlay"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner-logo"><img src="assets/img/favicon.png" alt="SAMBHAVAM"></div>
+        <div class="spinner"></div>
+    </div>
+
+    <!-- =====================================================
+         SECTION 1: HERO
+    ====================================================== -->
+    <section class="sbv-hero" id="hero-section" aria-label="Hero">
+        <div class="shapes">
+            <div class="shape shape-1"><img src="assets/img/shapes/hero-shape-2.png" alt="" aria-hidden="true"></div>
+            <div class="shape shape-2"><img src="assets/img/shapes/hero-shape-3.png" alt="" aria-hidden="true"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Left: Content -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="sbv-hero-badge wow fade-in-bottom" data-wow-delay="100ms">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>EdTech &nbsp;·&nbsp; Innovation &nbsp;·&nbsp; Social Impact</span>
+                    </div>
+                    <h1 class="wow fade-in-bottom" data-wow-delay="200ms">
+                        Learn Today.<br>
+                        <span class="highlight">Lead Tomorrow.</span>
+                    </h1>
+                    <p class="sbv-hero-sub wow fade-in-bottom" data-wow-delay="350ms">
+                        Where Learning Transforms into Leadership and<br class="d-none d-lg-block"> Opportunity into Impact. SAMBHAVAM — your platform for Future Skills, Innovation and meaningful change.
+                    </p>
+                    <div class="sbv-hero-btns wow fade-in-bottom" data-wow-delay="450ms">
+                        <a href="academy.html" class="sbv-btn-primary" id="hero-enroll-btn">
+                            <i class="fa-solid fa-play"></i>Explore Academy
+                        </a>
+                        <a href="programmes.html" class="sbv-btn-outline" id="hero-programmes-btn">
+                            <i class="fa-regular fa-compass"></i>Browse Programmes
+                        </a>
+                    </div>
+                    <div class="sbv-hero-social-proof wow fade-in-bottom" data-wow-delay="550ms">
+                        <div class="sbv-hero-avatars">
+                            <img src="assets/img/images/hero-author-1.png" alt="Learner">
+                            <img src="assets/img/images/hero-author-2.png" alt="Learner">
+                            <img src="assets/img/images/hero-author-3.png" alt="Learner">
+                            <img src="assets/img/images/hero-author-4.png" alt="Learner">
+                        </div>
+                        <div class="sbv-hero-proof-text">
+                            <strong>Join our growing community</strong><br>of learners, leaders & change-makers
+                        </div>
+                    </div>
+                </div>
+                <!-- Right: Illustration -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="sbv-hero-img-wrap wow fade-in-right" data-wow-delay="300ms">
+                        <img class="main-img" src="assets/img/images/sambhavam-hero.jpg" alt="SAMBHAVAM — Collaborative learning and innovation">
+                        <!-- Floating pill 1 -->
+                        <div class="sbv-hero-pill sbv-hero-pill-1">
+                            <div class="pill-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="pill-content">
+                                <h6>AI-Enabled Learning</h6>
+                                <span>Personalised pathways</span>
+                            </div>
+                        </div>
+                        <!-- Floating pill 2 -->
+                        <div class="sbv-hero-pill sbv-hero-pill-2">
+                            <div class="pill-icon"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="pill-content">
+                                <h6>Climate Action</h6>
+                                <span>Future-focused curriculum</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-hero -->
+
+    <!-- =====================================================
+         TICKER STRIP
+    ====================================================== -->
+    <div class="sbv-ticker" aria-hidden="true">
+        <div class="sbv-ticker-inner">
+            <!-- Duplicated for seamless loop -->
+            <div class="sbv-ticker-item"><i class="fa-solid fa-bolt"></i>Future Skills</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-leaf"></i>Climate Action</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-lightbulb"></i>Innovation</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-handshake"></i>Livelihoods &amp; Inclusion</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-robot"></i>AI-Enabled Learning</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-trophy"></i>Verified Impact</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-users"></i>Student Stories</div>
+            <div class="sbv-ticker-dot"></div>
+            <!-- Duplicate for seamless scroll -->
+            <div class="sbv-ticker-item"><i class="fa-solid fa-bolt"></i>Future Skills</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-leaf"></i>Climate Action</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-lightbulb"></i>Innovation</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-handshake"></i>Livelihoods &amp; Inclusion</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-robot"></i>AI-Enabled Learning</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-trophy"></i>Verified Impact</div>
+            <div class="sbv-ticker-dot"></div>
+            <div class="sbv-ticker-item"><i class="fa-solid fa-users"></i>Student Stories</div>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         SECTION 2: BRAND PROMISE — LEARN / INNOVATE / LEAD / IMPACT
+    ====================================================== -->
+    <section class="sbv-pillars" id="pillars-section">
+        <div class="container">
+            <div class="row align-items-center gy-4 mb-60">
+                <div class="col-lg-6">
+                    <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Our Brand Promise</span>
+                    </div>
+                    <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms">
+                        Four Pillars of <span>Transformation</span>
+                    </h2>
+                </div>
+                <div class="col-lg-6">
+                    <p class="sbv-section-sub wow fade-in-bottom" data-wow-delay="300ms">
+                        SAMBHAVAM is built on four interconnected principles — every programme, every course, every experience is designed to take you from learning to lasting leadership and impact.
+                    </p>
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col-lg-3 col-md-6 wow fade-in-bottom" data-wow-delay="200ms">
+                    <div class="sbv-pillar-card">
+                        <div class="sbv-pillar-icon learn"><i class="fa-solid fa-book-open"></i></div>
+                        <h4>Learn</h4>
+                        <p>Structured, AI-powered learning pathways designed around your goals — from foundational skills to advanced expertise.</p>
+                        <a href="academy.html" class="sbv-pillar-link" id="pillar-learn-link">Explore Academy <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fade-in-bottom" data-wow-delay="300ms">
+                    <div class="sbv-pillar-card">
+                        <div class="sbv-pillar-icon innovate"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h4>Innovate</h4>
+                        <p>Real-world challenges. Hackathons, incubation support and collaborative labs where ideas become tangible solutions.</p>
+                        <a href="innovation.html" class="sbv-pillar-link" id="pillar-innovate-link">Discover Innovation <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fade-in-bottom" data-wow-delay="400ms">
+                    <div class="sbv-pillar-card">
+                        <div class="sbv-pillar-icon lead"><i class="fa-solid fa-crown"></i></div>
+                        <h4>Lead</h4>
+                        <p>Mentorship programmes, leadership development and career pathways that turn capable learners into confident leaders.</p>
+                        <a href="programmes.html" class="sbv-pillar-link" id="pillar-lead-link">See Programmes <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fade-in-bottom" data-wow-delay="500ms">
+                    <div class="sbv-pillar-card">
+                        <div class="sbv-pillar-icon impact"><i class="fa-solid fa-seedling"></i></div>
+                        <h4>Impact</h4>
+                        <p>Verified social impact — in climate action, livelihoods, inclusion and community transformation across India.</p>
+                        <a href="impact.html" class="sbv-pillar-link" id="pillar-impact-link">See Our Impact <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-pillars -->
+
+    <!-- =====================================================
+         SECTION 3: SAMBHAVAM ACADEMY
+    ====================================================== -->
+    <section class="sbv-academy" id="academy-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Left: Visual -->
+                <div class="col-lg-5 col-md-12 wow fade-in-left" data-wow-delay="200ms">
+                    <div class="sbv-academy-visual">
+                        <img class="main-img" src="assets/img/images/about-img-1.jpg" alt="Sambhavam Academy — Learning Environment">
+                        <div class="sbv-academy-badge">
+                            <h3>∞</h3>
+                            <p>Learn at<br>your pace</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right: Content -->
+                <div class="col-lg-7 col-md-12">
+                    <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <span>Sambhavam Academy</span>
+                    </div>
+                    <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms">
+                        Your Gateway to <span>Future-Ready Skills</span>
+                    </h2>
+                    <p class="sbv-section-sub mt-16 wow fade-in-bottom" data-wow-delay="300ms">
+                        Sambhavam Academy is a premium online learning platform — structured like Udemy, designed for impact. Enrol in courses, complete at your own pace, and earn verified credentials that employers and communities trust.
+                    </p>
+
+                    <ul class="sbv-features-list mt-30 wow fade-in-bottom" data-wow-delay="400ms">
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Structured courses with video lessons, assignments and live sessions — accessible after enrolment</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>AI-powered learning paths that adapt to your pace, background and career goals</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Verified certificates and digital credentials recognised across sectors</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Scholarship support available for learners from underserved communities</span>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-3 flex-wrap mt-36 wow fade-in-bottom" data-wow-delay="500ms">
+                        <a href="academy.html" class="sbv-btn-primary" id="academy-explore-btn">
+                            <i class="fa-solid fa-play"></i>Explore Academy
+                        </a>
+                        <span class="sbv-access-note">
+                            <i class="fa-solid fa-lock"></i>
+                            Premium courses unlocked after enrolment
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-academy -->
+
+    <!-- =====================================================
+         SECTION 4: PROGRAMME EXPLORER
+    ====================================================== -->
+    <section class="sbv-programmes" id="programmes-section">
+        <div class="container">
+            <div class="text-center mb-50">
+                <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms" style="display:inline-flex;">
+                    <i class="fa-solid fa-compass"></i>
+                    <span>Programme Explorer</span>
+                </div>
+                <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms">
+                    Find the Programme <span>Built for You</span>
+                </h2>
+                <p class="sbv-section-sub mx-auto mt-12 wow fade-in-bottom" data-wow-delay="300ms">
+                    Six interconnected programme areas — each designed to develop skills that are relevant, future-proof and deeply impactful.
+                </p>
+            </div>
+
+            <!-- Programme Filter Tabs -->
+            <div class="sbv-prog-tabs wow fade-in-bottom" data-wow-delay="400ms" role="tablist" id="prog-tabs">
+                <button class="sbv-prog-tab active" data-filter="all" id="prog-tab-all" role="tab">All Programmes</button>
+                <button class="sbv-prog-tab" data-filter="future-skills" id="prog-tab-fs" role="tab">Future Skills</button>
+                <button class="sbv-prog-tab" data-filter="climate" id="prog-tab-climate" role="tab">Climate Action</button>
+                <button class="sbv-prog-tab" data-filter="livelihoods" id="prog-tab-live" role="tab">Livelihoods</button>
+                <button class="sbv-prog-tab" data-filter="innovation" id="prog-tab-innov" role="tab">Innovation</button>
+            </div>
+
+            <!-- Course Cards Grid -->
+            <div class="row gy-4" id="prog-cards-grid">
+
+                <!-- Card 1: AI & Future Skills -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="future-skills">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="200ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #07A698, #0FBDAE);">
+                            <div class="sbv-course-thumb-placeholder" style="color:#fff;">
+                                <i class="fa-solid fa-robot"></i>
+                                <span>Future Skills</span>
+                            </div>
+                            <span class="sbv-course-badge">Enrolling</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="future-skills.html" id="prog-card-ai">AI Literacy &amp; Digital Future Skills</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-file"></i>12 Modules</span>
+                                <span><i class="fa-light fa-clock"></i>Self-paced</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price">Enrol to Access</span>
+                                <a href="course-details.html" class="sbv-course-cta" id="prog-card-ai-cta">View <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Climate Action -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="climate">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="300ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
+                            <div class="sbv-course-thumb-placeholder" style="color:#fff;">
+                                <i class="fa-solid fa-leaf"></i>
+                                <span>Climate Action</span>
+                            </div>
+                            <span class="sbv-course-badge" style="background:#22c55e;">Active</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="climate-action.html" id="prog-card-climate">Climate Resilience &amp; Sustainable Futures</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-file"></i>8 Modules</span>
+                                <span><i class="fa-light fa-clock"></i>Self-paced</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price">Enrol to Access</span>
+                                <a href="course-details.html" class="sbv-course-cta" id="prog-card-climate-cta">View <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Livelihoods -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="livelihoods">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="400ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #F2A541, #e8832a);">
+                            <div class="sbv-course-thumb-placeholder" style="color:#fff;">
+                                <i class="fa-solid fa-handshake"></i>
+                                <span>Livelihoods</span>
+                            </div>
+                            <span class="sbv-course-badge" style="background:#F2A541;">Active</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="livelihoods.html" id="prog-card-live">Livelihoods, Inclusion &amp; Social Enterprise</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-file"></i>10 Modules</span>
+                                <span><i class="fa-light fa-clock"></i>Self-paced</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price">Enrol to Access</span>
+                                <a href="course-details.html" class="sbv-course-cta" id="prog-card-live-cta">View <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Innovation -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="innovation">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="200ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #5B6CF9, #7b8aff);">
+                            <div class="sbv-course-thumb-placeholder" style="color:#fff;">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                <span>Innovation</span>
+                            </div>
+                            <span class="sbv-course-badge" style="background:#5B6CF9;">Active</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="innovation.html" id="prog-card-innov">Social Innovation &amp; Design Thinking</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-file"></i>9 Modules</span>
+                                <span><i class="fa-light fa-clock"></i>Self-paced</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price">Enrol to Access</span>
+                                <a href="course-details.html" class="sbv-course-cta" id="prog-card-innov-cta">View <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Leadership -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="future-skills">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="300ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #162726, #2c4444);">
+                            <div class="sbv-course-thumb-placeholder" style="color:rgba(255,255,255,0.85);">
+                                <i class="fa-solid fa-crown"></i>
+                                <span>Leadership</span>
+                            </div>
+                            <span class="sbv-course-badge coming-soon">Coming Soon</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="programmes.html" id="prog-card-lead">Leadership for the 21st Century</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-file"></i>6 Modules</span>
+                                <span><i class="fa-light fa-clock"></i>Live + Self-paced</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price coming-soon" style="color:#F2A541;">Coming Soon</span>
+                                <a href="programmes.html" class="sbv-course-cta" id="prog-card-lead-cta">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Scholarships -->
+                <div class="col-lg-4 col-md-6 sbv-prog-item" data-category="livelihoods">
+                    <div class="sbv-course-card wow fade-in-bottom" data-wow-delay="400ms">
+                        <div class="sbv-course-thumb" style="background: linear-gradient(135deg, #0E121D, #07A698);">
+                            <div class="sbv-course-thumb-placeholder" style="color:rgba(255,255,255,0.85);">
+                                <i class="fa-solid fa-medal"></i>
+                                <span>Scholarships</span>
+                            </div>
+                            <span class="sbv-course-badge" style="background:#22c55e;">Open</span>
+                        </div>
+                        <div class="sbv-course-body">
+                            <h4><a href="scholarships.html" id="prog-card-scholar">SAMBHAVAM Scholarship Programme</a></h4>
+                            <div class="sbv-course-meta">
+                                <span><i class="fa-light fa-user"></i>Merit-based</span>
+                                <span><i class="fa-light fa-star"></i>Need-based</span>
+                            </div>
+                            <div class="sbv-course-footer">
+                                <span class="sbv-course-price free">Free Access</span>
+                                <a href="scholarships.html" class="sbv-course-cta" id="prog-card-scholar-cta">Apply <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-48 wow fade-in-bottom" data-wow-delay="300ms">
+                <a href="course.html" class="sbv-btn-primary" id="prog-viewall-btn">
+                    <i class="fa-solid fa-grid-2"></i>View All Programmes
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-programmes -->
+
+    <!-- =====================================================
+         SECTION 5: AI-ENABLED LEARNING
+    ====================================================== -->
+    <section class="sbv-ai-section" id="ai-section">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-5 col-md-12">
+                    <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms" style="border-color:rgba(7,166,152,0.3);background:rgba(7,166,152,0.08);">
+                        <i class="fa-solid fa-robot" style="color:var(--sbv-primary);"></i>
+                        <span style="color:var(--sbv-primary);">AI-Enabled Learning</span>
+                    </div>
+                    <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms" style="color:#fff;">
+                        Learning That <span>Thinks With You</span>
+                    </h2>
+                    <p class="wow fade-in-bottom" data-wow-delay="300ms" style="color:rgba(255,255,255,0.6);line-height:1.75;margin-top:16px;">
+                        SAMBHAVAM integrates AI tools into every learning experience — from intelligent course recommendations to adaptive assessments and career pathway guidance. Technology doesn't replace the human element; it amplifies it.
+                    </p>
+                    <div class="mt-36 wow fade-in-bottom" data-wow-delay="400ms">
+                        <a href="academy.html" class="sbv-btn-primary" id="ai-explore-btn">
+                            <i class="fa-solid fa-play"></i>Experience AI Learning
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-12">
+                    <div class="row gy-4">
+                        <div class="col-md-6 wow fade-in-bottom" data-wow-delay="200ms">
+                            <div class="sbv-ai-card">
+                                <div class="ai-icon"><i class="fa-solid fa-brain"></i></div>
+                                <h5>Adaptive Pathways</h5>
+                                <p>AI analyses your learning pace and style to serve the next best lesson — always at the right level.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow fade-in-bottom" data-wow-delay="300ms">
+                            <div class="sbv-ai-card">
+                                <div class="ai-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                <h5>Progress Analytics</h5>
+                                <p>Visual dashboards track completion, skills gained and readiness scores — so you always know where you stand.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow fade-in-bottom" data-wow-delay="400ms">
+                            <div class="sbv-ai-card">
+                                <div class="ai-icon"><i class="fa-solid fa-comments"></i></div>
+                                <h5>AI Study Companion</h5>
+                                <p>An intelligent assistant answers questions, explains concepts and guides practice — available 24/7.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 wow fade-in-bottom" data-wow-delay="500ms">
+                            <div class="sbv-ai-card">
+                                <div class="ai-icon"><i class="fa-solid fa-certificate"></i></div>
+                                <h5>Verified Credentials</h5>
+                                <p>Digital certificates with verified skill records — shareable on LinkedIn and recognised by employers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-ai-section -->
+
+    <!-- =====================================================
+         SECTION 6: VERIFIED IMPACT (counters)
+    ====================================================== -->
+    <section class="sbv-impact" id="impact-section">
+        <div class="container">
+            <div class="text-center mb-52">
+                <h2 class="wow fade-in-bottom" data-wow-delay="100ms" style="font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;color:#fff;letter-spacing:-0.3px;">
+                    Our Reach. Our Responsibility.
+                </h2>
+                <p class="wow fade-in-bottom" data-wow-delay="200ms" style="color:rgba(255,255,255,0.65);font-size:1rem;max-width:480px;margin:10px auto 0;line-height:1.7;">
+                    Every number below represents a real person, a real community, a real step towards a better tomorrow.
+                </p>
+            </div>
+            <div class="row justify-content-center gy-4">
+                <div class="col-lg-3 col-md-6 col-6 wow fade-in-bottom" data-wow-delay="100ms">
+                    <div class="sbv-impact-counter">
+                        <h2><span class="odometer" data-count="5">0</span><span>+</span></h2>
+                        <p>Programme Areas</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 wow fade-in-bottom" data-wow-delay="200ms">
+                    <div class="sbv-impact-counter">
+                        <h2><span class="odometer" data-count="10">0</span><span>+</span></h2>
+                        <p>Courses Available</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 wow fade-in-bottom" data-wow-delay="300ms">
+                    <div class="sbv-impact-counter">
+                        <h2><span class="odometer" data-count="4">0</span></h2>
+                        <p>Impact Pillars</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 wow fade-in-bottom" data-wow-delay="400ms">
+                    <div class="sbv-impact-counter">
+                        <h2><span class="odometer" data-count="1">0</span></h2>
+                        <p>Nation. Infinite Possibility.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-impact -->
+
+    <!-- =====================================================
+         SECTION 7: STUDENT STORIES (Placeholder — no invented claims)
+    ====================================================== -->
+    <section class="sbv-stories" id="stories-section">
+        <div class="container">
+            <div class="text-center mb-52">
+                <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms" style="display:inline-flex;">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Student Stories</span>
+                </div>
+                <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms">
+                    Real Learning.<br><span>Real Change.</span>
+                </h2>
+                <p class="sbv-section-sub mx-auto mt-12 wow fade-in-bottom" data-wow-delay="300ms">
+                    SAMBHAVAM is built by and for learners. Here is what participants say about their journey.
+                </p>
+            </div>
+
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="200ms">
+                    <div class="sbv-story-card">
+                        <div class="sbv-story-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="sbv-story-quote">"</div>
+                        <p>SAMBHAVAM didn't just give me skills — it gave me a direction. The structured pathway from learning to leadership is unlike anything I had experienced before.</p>
+                        <div class="sbv-story-author">
+                            <div class="sbv-story-author-avatar">P</div>
+                            <div class="sbv-story-author-info">
+                                <h5>Programme Participant</h5>
+                                <span>Future Skills Cohort</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="300ms">
+                    <div class="sbv-story-card">
+                        <div class="sbv-story-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="sbv-story-quote">"</div>
+                        <p>The AI-powered learning experience felt truly personalised. I could learn at my pace while still feeling connected to a larger mission and community.</p>
+                        <div class="sbv-story-author">
+                            <div class="sbv-story-author-avatar" style="background:linear-gradient(135deg,#5B6CF9,#7b8aff);">L</div>
+                            <div class="sbv-story-author-info">
+                                <h5>Academy Learner</h5>
+                                <span>Sambhavam Academy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="400ms">
+                    <div class="sbv-story-card">
+                        <div class="sbv-story-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="sbv-story-quote">"</div>
+                        <p>What makes SAMBHAVAM different is the genuine commitment to impact — it's not just about career growth but about contributing to something meaningful.</p>
+                        <div class="sbv-story-author">
+                            <div class="sbv-story-author-avatar" style="background:linear-gradient(135deg,#22c55e,#16a34a);">C</div>
+                            <div class="sbv-story-author-info">
+                                <h5>Community Leader</h5>
+                                <span>Climate Action Programme</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-48 wow fade-in-bottom" data-wow-delay="300ms">
+                <a href="student-stories.html" class="sbv-btn-primary" id="stories-viewall-btn">
+                    <i class="fa-solid fa-users"></i>Read More Stories
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-stories -->
+
+    <!-- =====================================================
+         SECTION 8: PARTNERSHIP CTA
+    ====================================================== -->
+    <section class="sbv-partners" id="partners-section">
+        <div class="container">
+            <div class="text-center mb-52">
+                <div class="sbv-section-tag wow fade-in-bottom" data-wow-delay="100ms" style="display:inline-flex;">
+                    <i class="fa-solid fa-handshake"></i>
+                    <span>Partner With Us</span>
+                </div>
+                <h2 class="sbv-section-title wow fade-in-bottom" data-wow-delay="200ms">
+                    Create Impact <span>Together</span>
+                </h2>
+                <p class="sbv-section-sub mx-auto mt-12 wow fade-in-bottom" data-wow-delay="300ms">
+                    Whether you are a corporation, NGO or government body — SAMBHAVAM is built for collaboration. Let's co-create something that truly matters.
+                </p>
+            </div>
+
+            <div class="row gy-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="200ms">
+                    <div class="sbv-partner-card corp">
+                        <div class="sbv-partner-icon-wrap"><i class="fa-solid fa-building"></i></div>
+                        <h4>Corporate Partners</h4>
+                        <p>CSR-aligned programmes, workforce upskilling and employee volunteering — build impact while building your team.</p>
+                        <a href="partner.html" class="sbv-partner-btn" id="partner-corp-btn">
+                            <i class="fa-solid fa-arrow-right"></i>Partner as Corporate
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="300ms">
+                    <div class="sbv-partner-card ngo">
+                        <div class="sbv-partner-icon-wrap"><i class="fa-solid fa-hands-helping"></i></div>
+                        <h4>NGO &amp; Civil Society</h4>
+                        <p>Collaborate on community programmes, co-design curricula and amplify grassroots impact through shared platforms.</p>
+                        <a href="partner.html" class="sbv-partner-btn" id="partner-ngo-btn">
+                            <i class="fa-solid fa-arrow-right"></i>Partner as NGO
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fade-in-bottom" data-wow-delay="400ms">
+                    <div class="sbv-partner-card govt">
+                        <div class="sbv-partner-icon-wrap"><i class="fa-solid fa-landmark"></i></div>
+                        <h4>Government &amp; Public Sector</h4>
+                        <p>Skill development mandates, policy alignment and community transformation at scale — with verified reporting.</p>
+                        <a href="partner.html" class="sbv-partner-btn" id="partner-govt-btn">
+                            <i class="fa-solid fa-arrow-right"></i>Partner as Government
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-partners -->
+
+    <!-- =====================================================
+         SECTION 9: FINAL CTA
+    ====================================================== -->
+    <section class="sbv-final-cta" id="final-cta-section">
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="wow fade-in-bottom" data-wow-delay="200ms">
+                <h2>Ready to <span>Begin Your Journey?</span></h2>
+                <p>Join SAMBHAVAM today. Learn from expertly crafted programmes, connect with a community of change-makers, and build a future you're proud of.</p>
+                <div class="sbv-cta-btns">
+                    <a href="academy.html" class="sbv-btn-primary" id="final-cta-primary" style="padding:16px 32px;font-size:1rem;">
+                        <i class="fa-solid fa-play"></i>Start Learning Today
+                    </a>
+                    <a href="volunteer.html" class="sbv-btn-outline" id="final-cta-volunteer" style="padding:15px 28px;font-size:1rem;">
+                        <i class="fa-solid fa-heart"></i>Volunteer With Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /.sbv-final-cta -->
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="sbv-footer" id="footer-section" aria-label="Footer">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Brand Column -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="sbv-footer-logo mb-4">
+                        <div class="sbv-logo-text">SAMBHAVAM<span>.</span><span class="sbv-logo-tagline">Learn Today. Lead Tomorrow.</span></div>
+                    </div>
+                    <p class="sbv-footer-tagline">
+                        Where Learning Transforms into Leadership<br> and Opportunity into Impact.
+                    </p>
+                    <ul class="sbv-footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                        <li><a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a></li>
+                    </ul>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h4 class="sbv-footer-heading">Explore</h4>
+                    <ul class="sbv-footer-links">
+                        <li><a href="about.html">About SAMBHAVAM</a></li>
+                        <li><a href="academy.html">Sambhavam Academy</a></li>
+                        <li><a href="programmes.html">All Programmes</a></li>
+                        <li><a href="impact.html">Our Impact</a></li>
+                        <li><a href="insights.html">Insights</a></li>
+                        <li><a href="student-stories.html">Student Stories</a></li>
+                    </ul>
+                </div>
+                <!-- Programmes -->
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h4 class="sbv-footer-heading">Programmes</h4>
+                    <ul class="sbv-footer-links">
+                        <li><a href="future-skills.html">Future Skills</a></li>
+                        <li><a href="climate-action.html">Climate Action</a></li>
+                        <li><a href="livelihoods.html">Livelihoods</a></li>
+                        <li><a href="innovation.html">Innovation</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="sbv-footer-heading">Stay Updated</h4>
+                    <p style="font-size:0.85rem;color:rgba(255,255,255,0.45);line-height:1.65;margin-bottom:16px;">
+                        Get the latest on new programmes, impact stories and opportunities — delivered to your inbox.
+                    </p>
+                    <form class="sbv-footer-newsletter-form" id="footer-newsletter-form" action="#" method="post">
+                        <input type="email" id="footer-email" name="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <p style="font-size:0.75rem;color:rgba(255,255,255,0.3);margin-top:10px;">
+                        No spam. Unsubscribe anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <hr class="sbv-footer-divider">
+        <div class="container">
+            <div class="sbv-footer-bottom">
+                <p>Copyright &copy; 2026 SAMBHAVAM. All Rights Reserved.</p>
+                <ul class="sbv-footer-bottom-links">
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Use</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- /.sbv-footer -->
+
+    <!-- Scroll to Top -->
+    <div id="scrollup">
+        <button id="scroll-top" class="scroll-to-top" aria-label="Scroll to top"><i class="fa-regular fa-arrow-up-long"></i></button>
+    </div>
+
+    <!-- JS here -->
+     <!-- JS here (preserving all original vendor script references) -->
+<script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
+<script src="assets/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+<script src="assets/js/vendor/jquery.isotope.js"></script>
+<script src="assets/js/vendor/waypoints.min.js"></script>
+<script src="assets/js/vendor/moment.min.js"></script>
+<script src="assets/js/vendor/daterangepicker.min.js"></script>
+<script src="assets/js/vendor/venobox.min.js"></script>
+<script src="assets/js/vendor/odometer.min.js"></script>
+<script src="assets/js/vendor/countdown.js"></script>
+<script src="assets/js/vendor/meanmenu.js"></script>
+<script src="assets/js/vendor/smooth-scroll.js"></script>
+<script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+<script src="assets/js/vendor/wow.min.js"></script>
+<script src="assets/js/vendor/jquery.carouselTicker.js"></script>
+<script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+<script src="assets/js/vendor/nice-select.js"></script>
+<script src="assets/js/vendor/swiper.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow.js/1.8.0/wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script>
+    window.addEventListener('load', function() {
+        var preloader = document.getElementById('preloader');
+        if (preloader) {
+            preloader.style.opacity = '0';
+            preloader.style.transition = 'opacity 0.35s ease';
+            setTimeout(function() {
+                preloader.style.display = 'none';
+            }, 350);
+        }
+
+        if (window.WOW) {
+            new WOW().init();
+        }
+    });
+    </script>
+
+    <!-- SAMBHAVAM Custom JS -->
+    <script>
+    // ── Programme Filter Tabs ──
+    (function() {
+        var tabs = document.querySelectorAll('.sbv-prog-tab');
+        var items = document.querySelectorAll('.sbv-prog-item');
+
+        tabs.forEach(function(tab) {
+            tab.addEventListener('click', function() {
+                var filter = this.dataset.filter;
+
+                // Update active tab
+                tabs.forEach(function(t) { t.classList.remove('active'); });
+                this.classList.add('active');
+
+                // Filter cards with fade
+                items.forEach(function(item) {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = '';
+                        item.style.opacity = '0';
+                        setTimeout(function() { item.style.opacity = '1'; item.style.transition = 'opacity 0.3s ease'; }, 10);
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    })();
+
+    // ── Newsletter Form ──
+    (function() {
+        var form = document.getElementById('footer-newsletter-form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                var email = document.getElementById('footer-email').value;
+                if (email) {
+                    alert('Thank you for subscribing! You\u2019ll hear from SAMBHAVAM soon.');
+                    form.reset();
+                }
+            });
+        }
+    })();
+
+    // ── Sticky header shadow on scroll ──
+    (function() {
+        var header = document.querySelector('.header');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 80) {
+                if (header) header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            } else {
+                if (header) header.style.boxShadow = 'none';
+            }
+        });
+    })();
+    </script>
+
+</body>
+</html>

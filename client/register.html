@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Register | SAMBHAVAM Foundation</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --sbv-teal: #07A698; --sbv-dark: #0E121D; }
+        .sbv-sunburst-line { height: 4px; background: linear-gradient(90deg, #003882, #07A698, #169136, #F18805, #E53914); }
+    </style>
+</head>
+
+<body class="bg-light">
+    <div class="sbv-sunburst-line"></div>
+    <header class="py-3 bg-white border-bottom text-center">
+        <a href="index.html" class="text-decoration-none fw-bold fs-3 text-dark">SAMBHAVAM<span class="text-success">.</span> <span class="fs-6 text-muted fw-normal">FOUNDATION</span></a>
+    </header>
+
+    <div class="container py-5" style="max-width:480px;">
+        <div class="bg-white p-5 rounded-4 border shadow-sm">
+            <h3 class="fw-bold mb-1 text-center">Create Your Account</h3>
+            <p class="text-muted small text-center mb-4">Join the SAMBHAVAM Learning &amp; Impact Network</p>
+
+            <div id="authAlert" class="alert alert-danger d-none small"></div>
+
+            <form id="registerForm">
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Full Name</label>
+                    <input type="text" id="regName" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Email Address</label>
+                    <input type="email" id="regEmail" class="form-control" placeholder="name@example.com" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Password</label>
+                    <input type="password" id="regPassword" class="form-control" placeholder="At least 6 characters" minlength="6" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label fw-bold small">Register As</label>
+                    <select id="regRole" class="form-select">
+                        <option value="STUDENT">Student / Learner</option>
+                        <option value="INSTRUCTOR">Instructor / Mentor</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-success w-100 py-3 fw-bold mt-2" style="background:#169136;border:none;">Create Account</button>
+            </form>
+
+            <div class="text-center mt-4 pt-3 border-top small">
+                Already registered? <a href="login.html" class="fw-bold text-primary text-decoration-none">Login Here</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

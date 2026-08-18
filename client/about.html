@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="About SAMBHAVAM Foundation — Transforming learning into leadership and opportunity into impact through Future Skills, Climate Action, Livelihoods and Social Innovation.">
+    <meta name="keywords" content="About SAMBHAVAM, SAMBHAVAM Foundation, Social Impact, EdTech, Mission, Vision, Values, Leadership">
+
+    <title>About Us | SAMBHAVAM Foundation</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/venobox.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/keyframe-animation.css">
+    <link rel="stylesheet" href="assets/css/odometer.min.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/daterangepicker.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/swiper.min.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== SAMBHAVAM BRAND SYSTEM & LOGO SPECTRUM ===== */
+        :root {
+            --sbv-blue: #003882;
+            --sbv-teal: #07A698;
+            --sbv-green: #169136;
+            --sbv-lime: #74A723;
+            --sbv-gold: #F18805;
+            --sbv-orange: #E53914;
+            --sbv-primary: #07A698;
+            --sbv-primary-dark: #057A6F;
+            --sbv-dark: #0E121D;
+            --sbv-dark-2: #131924;
+            --sbv-heading: #162726;
+            --sbv-text: #6C706F;
+            --sbv-grey: #F2F4F7;
+            --sbv-sunburst: linear-gradient(90deg, #003882 0%, #07A698 25%, #169136 50%, #F18805 75%, #E53914 100%);
+        }
+
+        .sbv-sunburst-line {
+            height: 4px;
+            width: 100%;
+            background: var(--sbv-sunburst);
+        }
+
+        .sbv-topbar {
+            background: var(--sbv-dark);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(7, 166, 152, 0.2);
+        }
+        .sbv-topbar .top-bar-list li, .sbv-topbar .top-bar-list li a {
+            color: rgba(255,255,255,0.7);
+            font-size: 13px;
+        }
+        .sbv-topbar .top-bar-list li a:hover { color: var(--sbv-teal); }
+        .sbv-topbar .register-box a { color: rgba(255,255,255,0.85); font-size: 13px; }
+
+        .sbv-logo-text {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.6rem;
+            color: var(--sbv-heading);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+        .sbv-logo-text span.dot { color: var(--sbv-gold); }
+        .sbv-logo-tagline {
+            font-size: 0.6rem;
+            font-weight: 600;
+            color: var(--sbv-green);
+            display: block;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        /* Page Banner */
+        .sbv-page-banner {
+            background: linear-gradient(135deg, var(--sbv-dark) 0%, #131924 60%, #1a2635 100%);
+            padding: 100px 0 70px;
+            position: relative;
+            overflow: hidden;
+            color: #fff;
+        }
+        .sbv-page-banner::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 70% at 80% 50%, rgba(7,166,152,0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .sbv-page-banner h1 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 16px;
+        }
+        .sbv-page-banner p {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.7);
+            max-width: 600px;
+        }
+
+        /* Section Tags & Typography */
+        .sbv-section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(7,166,152,0.08);
+            border: 1px solid rgba(7,166,152,0.2);
+            border-radius: 50px;
+            padding: 5px 16px;
+            margin-bottom: 16px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--sbv-teal);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .sbv-card {
+            background: #fff;
+            border: 1px solid #E8ECF0;
+            border-radius: 16px;
+            padding: 32px 28px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .sbv-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+            border-color: rgba(7,166,152,0.3);
+        }
+
+        .sbv-icon-box {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        /* Buttons */
+        .sbv-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--sbv-teal);
+            color: #fff;
+            padding: 13px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .sbv-btn-primary:hover {
+            background: var(--sbv-primary-dark);
+            box-shadow: 0 10px 28px rgba(7,166,152,0.3);
+            color: #fff;
+        }
+
+        /* Footer */
+        .sbv-footer {
+            background: var(--sbv-dark-2);
+            padding: 70px 0 0;
+            border-top: 1px solid rgba(7,166,152,0.15);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Spectrum Bar -->
+    <div class="sbv-sunburst-line"></div>
+
+    <!-- Header -->
+    <header class="header header-1 header-3 sticky-active">
+        <div class="top-bar sbv-topbar">
+            <div class="container">
+                <div class="top-bar-inner">
+                    <div class="top-bar-left">
+                        <ul class="top-bar-list">
+                            <li><i class="fa-regular fa-envelope"></i><a href="mailto:info@sambhavam.org">info@sambhavam.org</a></li>
+                            <li><i class="fa-regular fa-location-dot"></i><span>SAMBHAVAM Foundation — India</span></li>
+                        </ul>
+                    </div>
+                    <div class="top-bar-right">
+                        <div class="register-box">
+                            <i class="fa-regular fa-user"></i>
+                            <a href="login.html">Login / Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="primary-header">
+            <div class="container">
+                <div class="primary-header-inner">
+                    <div class="header-logo">
+                        <a href="index.html">
+                            <div class="sbv-logo-text">SAMBHAVAM<span class="dot">.</span><span class="sbv-logo-tagline">FOUNDATION</span></div>
+                        </a>
+                    </div>
+                    <div class="header-left-inner">
+                        <div class="header-menu-wrap">
+                            <div class="mobile-menu-items">
+                                <ul class="sub-menu">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li class="active"><a href="about.html">About</a></li>
+                                    <li><a href="academy.html">Academy</a></li>
+                                    <li class="menu-item-has-children">
+                                        <a href="programmes.html">Programmes</a>
+                                        <ul>
+                                            <li><a href="future-skills.html">Future Skills</a></li>
+                                            <li><a href="climate-action.html">Climate Action</a></li>
+                                            <li><a href="livelihoods.html">Livelihoods &amp; Inclusion</a></li>
+                                            <li><a href="innovation.html">Innovation</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="impact.html">Impact</a></li>
+                                    <li><a href="insights.html">Insights</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="header-right-wrap">
+                        <a href="academy.html" class="ed-primary-btn">Enroll Now</a>
+                        <div class="header-right-item d-lg-none">
+                            <a href="javascript:void(0)" class="mobile-side-menu-toggle"><i class="fa-sharp fa-solid fa-bars"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-side-menu">
+        <div class="side-menu-content">
+            <div class="side-menu-head">
+                <div class="sbv-logo-text">SAMBHAVAM<span class="dot">.</span><span class="sbv-logo-tagline">FOUNDATION</span></div>
+                <button class="mobile-side-menu-close"><i class="fa-regular fa-xmark"></i></button>
+            </div>
+            <div class="side-menu-wrap"></div>
+        </div>
+    </div>
+    <div class="mobile-side-menu-overlay"></div>
+
+    <!-- Page Banner -->
+    <section class="sbv-page-banner">
+        <div class="container">
+            <div class="sbv-section-tag"><i class="fa-solid fa-compass"></i> About SAMBHAVAM</div>
+            <h1>Empowering Futures.<br>Transforming Lives.</h1>
+            <p>Where Learning Transforms into Leadership and Opportunity into Impact. SAMBHAVAM Foundation is driving tech-enabled social innovation across India.</p>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-5 bg-white">
+        <div class="container py-4">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <div class="sbv-section-tag"><i class="fa-solid fa-bullseye"></i> Our Purpose</div>
+                    <h2 class="fw-bold mb-3" style="color:var(--sbv-heading);">A Catalyst for Social Transformation</h2>
+                    <p class="text-muted leading-relaxed mb-4">
+                        SAMBHAVAM Foundation bridges the gap between potential and opportunity. By blending modern EdTech infrastructure with community-driven empowerment, we prepare youth, women, and underserved groups for the future economy.
+                    </p>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="p-3 rounded border bg-light">
+                                <h5 class="fw-bold text-dark"><i class="fa-solid fa-eye me-2" style="color:var(--sbv-teal);"></i> Our Vision</h5>
+                                <p class="small text-muted mb-0">An inclusive India where high-quality learning, future skills, and economic opportunities are accessible to all.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-3 rounded border bg-light">
+                                <h5 class="fw-bold text-dark"><i class="fa-solid fa-rocket me-2" style="color:var(--sbv-gold);"></i> Our Mission</h5>
+                                <p class="small text-muted mb-0">Equip 1,000,000+ individuals with Future Skills, Climate Consciousness, and Livelihood capabilities by 2030.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="assets/img/images/about-img-1.jpg" alt="SAMBHAVAM Mission" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="py-5" style="background:var(--sbv-grey);">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <div class="sbv-section-tag"><i class="fa-solid fa-layer-group"></i> Core Framework</div>
+                <h2 class="fw-bold" style="color:var(--sbv-heading);">The SAMBHAVAM Ecosystem</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="sbv-card">
+                        <div class="sbv-icon-box" style="background:rgba(0,56,130,0.1);color:var(--sbv-blue);"><i class="fa-solid fa-book-open"></i></div>
+                        <h4>1. Learn</h4>
+                        <p class="text-muted small">Adaptive, AI-assisted learning pathways in high-demand technical and vocational disciplines.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="sbv-card">
+                        <div class="sbv-icon-box" style="background:rgba(7,166,152,0.1);color:var(--sbv-teal);"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h4>2. Innovate</h4>
+                        <p class="text-muted small">Incubation, hackathons, and real-world problem solving in climate action and technology.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="sbv-card">
+                        <div class="sbv-icon-box" style="background:rgba(241,136,5,0.1);color:var(--sbv-gold);"><i class="fa-solid fa-crown"></i></div>
+                        <h4>3. Lead</h4>
+                        <p class="text-muted small">Mentorship and leadership development to build self-reliant change-makers.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="sbv-card">
+                        <div class="sbv-icon-box" style="background:rgba(229,57,20,0.1);color:var(--sbv-orange);"><i class="fa-solid fa-seedling"></i></div>
+                        <h4>4. Impact</h4>
+                        <p class="text-muted small">Measurable community transformation, sustainable livelihoods, and verified social outcome metrics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 text-center text-white" style="background:var(--sbv-dark);">
+        <div class="container py-4">
+            <h2 class="fw-bold mb-3">Be Part of the Change</h2>
+            <p class="text-white-50 mx-auto max-w-lg mb-4" style="max-width:550px;">Join SAMBHAVAM Foundation as a student, mentor, partner, or volunteer to shape a better tomorrow.</p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="academy.html" class="sbv-btn-primary">Explore Academy</a>
+                <a href="partner.html" class="btn btn-outline-light px-4 py-2 fw-semibold">Partner With Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="sbv-footer">
+        <div class="container">
+            <div class="row g-4 pb-4">
+                <div class="col-lg-4">
+                    <div class="sbv-logo-text text-white mb-2">SAMBHAVAM<span class="dot">.</span><span class="sbv-logo-tagline text-white-50">FOUNDATION</span></div>
+                    <p class="text-white-50 small">Where Learning Transforms into Leadership and Opportunity into Impact.</p>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-white fw-bold mb-3">Explore</h6>
+                    <ul class="list-unstyled text-white-50 small">
+                        <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><a href="academy.html" class="text-white-50 text-decoration-none">Academy</a></li>
+                        <li class="mb-2"><a href="impact.html" class="text-white-50 text-decoration-none">Impact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-white fw-bold mb-3">Programmes</h6>
+                    <ul class="list-unstyled text-white-50 small">
+                        <li class="mb-2"><a href="future-skills.html" class="text-white-50 text-decoration-none">Future Skills</a></li>
+                        <li class="mb-2"><a href="climate-action.html" class="text-white-50 text-decoration-none">Climate Action</a></li>
+                        <li class="mb-2"><a href="livelihoods.html" class="text-white-50 text-decoration-none">Livelihoods</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-white fw-bold mb-3">Contact</h6>
+                    <p class="text-white-50 small"><i class="fa-regular fa-envelope me-2"></i> info@sambhavam.org</p>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 m-0">
+            <div class="py-3 text-center text-white-50 small">
+                Copyright &copy; 2026 SAMBHAVAM Foundation. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
